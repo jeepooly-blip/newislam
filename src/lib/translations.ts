@@ -77,7 +77,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Islamic Values',
     cat_stories: 'Stories & History',
     cat_times: 'Special Times',
-      },
+  },
   ar: {
     title: 'أبجدية الإسلام',
     subtitle: 'اكتشف العالم الجميل للإسلام من خلال 26 حرفًا رائعًا. تعلم العب والنمو مع قصص صُنعت خصيصًا لك!',
@@ -116,7 +116,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'القيم الإسلامية',
     cat_stories: 'القصص والتاريخ',
     cat_times: 'المناسبات الخاصة',
-      },
+  },
   ur: {
     title: 'اسلام کی تہجی',
     subtitle: '26 خوبصورت حروف کے ذریعے اسلام کی خوبصورت دنیا دریابیں۔ سیکھیں، کھیلیں، اور اپنے لیے بنائی گئی کہانیوں کے ساتھ بڑھیں!',
@@ -155,7 +155,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'اسلامی اقدار',
     cat_stories: 'قصے اور تاریخ',
     cat_times: 'خاص اوقات',
-      },
+  },
   tr: {
     title: 'İslam Alfabesi',
     subtitle: '26 harika harf aracılığıyla İslam\'ın güzel dünyasını keşfedin. Sadece sizin için hazırlanan hikayelerle öğrenin, oynayın ve büyüyün!',
@@ -194,7 +194,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'İslami Değerler',
     cat_stories: 'Hikayeler ve Tarih',
     cat_times: 'Özel Zamanlar',
-      },
+  },
   fr: {
     title: 'L\'ABC de l\'Islam',
     subtitle: 'Découvrez le magnifique monde de l\'Islam à travers 26 lettres merveilleuses. Apprenez, jouez et grandissez avec des histoires faites juste pour vous !',
@@ -233,8 +233,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Valeurs Islamiques',
     cat_stories: 'Histoires et Histoire',
     cat_times: 'Moments Spéciaux',
-      }
-      },
+  },
   es: {
     title: 'El ABC del Islam',
     subtitle: 'Descubre el hermoso mundo del Islam a través de 26 letras maravillosas. ¡Aprende, juega y crece con historias hechas solo para ti!',
@@ -273,7 +272,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Valores Islámicos',
     cat_stories: 'Historias e Historia',
     cat_times: 'Momentos Especiales',
-      },
+  },
   hi: {
     title: 'इस्लाम की ABC',
     subtitle: '26 अद्भुत अक्षरों के माध्यम से इस्लाम की सुंदर दुनिया की खोज करें। सीखें, खेलें, और आपके लिए बनाई गई कहानियों के साथ बढ़ें!',
@@ -312,7 +311,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'इस्लामी मूल्य',
     cat_stories: 'कहानियां और इतिहास',
     cat_times: 'विशेष अवसर',
-      },
+  },
   id: {
     title: 'ABC Islam',
     subtitle: 'Temukan dunia indah Islam melalui 26 huruf yang luar biasa. Belajar, bermain, dan tumbuh dengan cerita yang dibuat khusus untuk Anda!',
@@ -351,7 +350,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Nilai-Nilai Islam',
     cat_stories: 'Kisah & Sejarah',
     cat_times: 'Waktu Istimewa',
-      },
+  },
   de: {
     title: 'Das ABC des Islam',
     subtitle: 'Entdecken Sie die wunderschöne Welt des Islam durch 26 wunderbare Buchstaben. Lernen, spielen und wachsen Sie mit Geschichten, die speziell für Sie gemacht sind!',
@@ -390,7 +389,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Islamische Werte',
     cat_stories: 'Geschichten & Geschichte',
     cat_times: 'Besondere Zeiten',
-      },
+  },
   ru: {
     title: 'Алфавит Ислама',
     subtitle: 'Откройте прекрасный мир Ислама через 26 замечательных букв. Учитесь, играйте и растите с историями, созданными специально для вас!',
@@ -429,7 +428,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Исламские Ценности',
     cat_stories: 'Истории и История',
     cat_times: 'Особые Времена',
-      },
+  },
   bn: {
     title: 'ইসলামের ABC',
     subtitle: '২৬টি অসাধারণ অক্ষরের মাধ্যমে ইসলামের সুন্দর পৃথিবী আবিষ্কার করুন। শিখুন, খেলুন, এবং শুধুমাত্র আপনার জন্য তৈরি গল্প দিয়ে বড় হন!',
@@ -468,7 +467,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'ইসলামী মূল্যবোধ',
     cat_stories: 'গল্প ও ইতিহাস',
     cat_times: 'বিশেষ সময়',
-      },
+  },
   pt: {
     title: 'O ABC do Islã',
     subtitle: 'Descubra o lindo mundo do Islã através de 26 letras maravilhosas. Aprenda, brinque e cresça com histórias feitas só para você!',
@@ -507,7 +506,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Valores Islâmicos',
     cat_stories: 'Histórias e História',
     cat_times: 'Momentos Especiais',
-      },
+  },
   zh: {
     title: '伊斯兰ABC',
     subtitle: '通过26个美妙的字母发现伊斯兰的美丽世界。学习、玩耍，与专为你创作的故事一起成长！',
@@ -546,7 +545,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: '伊斯兰价值观',
     cat_stories: '故事与历史',
     cat_times: '特别时节',
-      },
+  },
   ja: {
     title: 'イスラムのABC',
     subtitle: '26の素晴らしい文字を通じて、イスラムの美しい世界を発見しましょう。学び、遊び、あなたのために作られた物語と一緒に成長しましょう！',
@@ -585,7 +584,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'イスラムの価値観',
     cat_stories: '物語と歴史',
     cat_times: '特別な時',
-      },
+  },
   sw: {
     title: 'ABC ya Uislamu',
     subtitle: 'Gundua ulimjmu mzuri wa Uislamu kupitia herufi 26 za ajabu. Jifunze, cheza, na ukuze na hadithi zilizotengenezwa hasa kwako!',
@@ -624,7 +623,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: 'Maadili ya Kiislamu',
     cat_stories: 'Hadithi na Historia',
     cat_times: 'Nyakati Maalum',
-      },
+  },
   ko: {
     title: '이슬람의 ABC',
     subtitle: '26개의 멋진 글자를 통해 이슬람의 아름다운 세계를 발견하세요. 배우고, 놀고, 당신을 위해 만들어진 이야기와 함께 성장하세요!',
@@ -663,7 +662,7 @@ const TRANSLATIONS: Record<Locale, {
     cat_values: '이슬람 가치관',
     cat_stories: '이야기와 역사',
     cat_times: '특별한 시간',
-      },
+  },
 };
 
 export function t(locale: Locale, key: keyof typeof TRANSLATIONS.en): string {
